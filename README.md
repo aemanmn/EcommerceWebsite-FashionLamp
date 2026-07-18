@@ -1,4 +1,4 @@
-# E-Commerce Website (MERN Stack)
+# Fashion Lamp Ecommerce Website (MERN Stack)
 
 ## Description
 This project is a fully functional e-commerce website built using the MERN (MongoDB, Express, React, Node.js) stack. It features user authentication, product management, a shopping cart, order placement, and payment gateway integration. The admin dashboard allows for efficient store management, including order tracking and product uploads.
@@ -27,11 +27,11 @@ This project is a fully functional e-commerce website built using the MERN (Mong
 ## Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/mern-ecommerce.git
+   git clone https://github.com/yourusername/Ecommerce-FasionLamp.git
    ```
 2. Navigate to the project directory:
    ```bash
-   cd mern-ecommerce
+   cd Ecommerce-FasionLamp
    ```
 3. Install dependencies for both frontend and backend:
    ```bash
@@ -61,7 +61,6 @@ This project is a fully functional e-commerce website built using the MERN (Mong
 - **Frontend**: React, Redux, React Router
 - **Backend**: Node.js, Express, MongoDB
 - **Authentication**: JWT
-- **Payment**: Stripe, Razorpay
 - **Image Uploads**: Cloudinary, Multer
 - **Deployment**: Vercel
 
@@ -71,11 +70,7 @@ To deploy the project on Vercel:
 2. Connect the repository to Vercel.
 3. Deploy both the frontend and backend separately.
 
-Credits : https://youtu.be/7E6um7NGmeE?si=3tdDDz2_2CrXqJwe
 
-## Contributors
-- **Divanshi Jain** - [GitHub Profile](https://github.com/DivanshiJain2005)
 
-## License
-This project is licensed under the MIT License.
+
 
